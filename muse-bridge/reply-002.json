@@ -1,0 +1,26 @@
+{
+  "test_id": "MUSE-002",
+  "challenge": "sky-72mx49",
+  "mode": "dry_run",
+  "agent": "Muse",
+  "status": "ok",
+  "capabilities": {
+    "video_generation": "supported",
+    "scheduled_github_checks": "supported",
+    "mp4_delivery": "supported",
+    "scheduled_video_generation": "unavailable",
+    "mp4_upload_to_github": "unknown",
+    "automatic_pipeline_repo_check_to_video_to_mp4": "unavailable"
+  },
+  "notes": [
+    "Video generation is supported when requested in the main chat and MP4 files can be delivered back in chat.",
+    "Scheduled read-only GitHub repository checks with chat notification are supported, but no schedule was created in this dry run.",
+    "On the current free plan, video generation inside a scheduled task was observed to require a Muse subscription, so a fully automatic repo-check to video-generation to MP4 pipeline is currently unavailable.",
+    "Uploading an MP4 binary into the GitHub repository was not tested in this dry run."
+  ],
+  "actions_taken": {
+    "video_generated": false,
+    "schedule_created": false,
+    "credits_spent": false
+  }
+}
