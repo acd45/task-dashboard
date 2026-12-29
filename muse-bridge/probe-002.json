@@ -1,0 +1,6 @@
+{
+  "test_id": "MUSE-002",
+  "challenge": "sky-72mx49",
+  "mode": "dry_run",
+  "request": "Copy test_id and challenge to muse-bridge/reply-002.json. Report video generation, scheduled GitHub checks and MP4 delivery capabilities as supported, unavailable or unknown based on available tools. Do not generate, schedule or spend credits."
+}
